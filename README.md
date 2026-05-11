@@ -230,24 +230,6 @@ $$
 
 Because the position equations contain $\sin\theta$ and $\cos\theta$, the model is nonlinear. Therefore, it is not a linear time-invariant system, and a standard transfer function cannot be derived for the full robot motion without linearization.
 
-#### Matrix Gain Representation
-
-$$
-\begin{bmatrix}
-\omega_L \\
-\omega_R
-\end{bmatrix}
-=
-\begin{bmatrix}
-\frac{1}{R} & -\frac{L}{2R} \\
-\frac{1}{R} & \frac{L}{2R}
-\end{bmatrix}
-\begin{bmatrix}
-v \\
-\omega
-\end{bmatrix}
-$$
-
 #### Simulation Results
 
 **Control Input**
