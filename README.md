@@ -3,10 +3,11 @@
 > **ELG 4913 - Electrical Engineering Design Project II**  
 > University of Ottawa | Final Report | April 17, 2026
 
-**Team:** 
-Marie Annaëlle Alison Emilien: <https://www.linkedin.com/in/alison-emilien/>
-Mykhailo Selivanov: <https://www.linkedin.com/in/mykhailo-selivanov1993/>
-Fatoumata Tatcher Traore: <https://www.linkedin.com/in/fatoumata-traore-05b3172a5/>
+**Team:** </br>
+Marie Annaëlle Alison Emilien: <https://www.linkedin.com/in/alison-emilien/> </br>
+Mykhailo Selivanov: <https://www.linkedin.com/in/mykhailo-selivanov1993/> </br>
+Fatoumata Tatcher Traore: <https://www.linkedin.com/in/fatoumata-traore-05b3172a5/> </br>
+</br>
 **Repository:** <https://github.com/Alison0704/Capstone-JimE>  
 **Interface Demo:** <https://alison0704.github.io/Capstone-JimE-Interface/>
 
